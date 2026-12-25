@@ -1,5 +1,5 @@
 import joblib
-from schema import InputSchema
+from schema import InputSchemaV1
 
 class Model:
 
@@ -8,8 +8,8 @@ class Model:
         self.load_model
 
     def load_model(self):
-        self.model = joblib.load("../models/light_pipeline_model.pkl")
+        self.model = joblib.load("../version_1/models/light_pipeline_model.pkl")
 
-    def predict(self, input: InputSchema):
+    def predict(self, input: InputSchemaV1):
 
         return self.model.predict(input)[0]

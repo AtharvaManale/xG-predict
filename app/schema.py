@@ -1,7 +1,7 @@
 from pydantic import BaseModel, field_validator
 
 
-class InputSchema(BaseModel):
+class InputSchemaV1(BaseModel):
     x_coordinate: float
     y_coordinate: float
     body_part: str
