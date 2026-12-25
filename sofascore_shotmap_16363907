@@ -1,0 +1,2673 @@
+{
+    "shotmap": [
+        {
+            "player": {
+                "name": "Bradley Barcola",
+                "slug": "barcola-bradley",
+                "shortName": "B. Barcola",
+                "position": "F",
+                "jerseyNumber": "29",
+                "userCount": 94178,
+                "gender": "M",
+                "sofascoreId": "5fb-ghv",
+                "id": 996952,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "برادلي باركولا",
+                        "bn": "ব্র্যাডলি বারকোলা",
+                        "hi": "ब्रैडली बारकोला",
+                        "ru": "Брэдли Баркола"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ب. باركولا",
+                        "bn": "বি. বারকোলা",
+                        "hi": "बी. बारकोला",
+                        "ru": "Б. Баркола"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 10.1,
+                "y": 39.1,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "close-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 58,
+                "z": 1.4
+            },
+            "blockCoordinates": {
+                "x": 1.2,
+                "y": 42.6,
+                "z": 0
+            },
+            "xg": 0.074457429349422,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9363343,
+            "time": 90,
+            "addedTime": 2,
+            "timeSeconds": 5503,
+            "draw": {
+                "start": {
+                    "x": 39.1,
+                    "y": 10.1
+                },
+                "block": {
+                    "x": 42.6,
+                    "y": 1.2
+                },
+                "end": {
+                    "x": 42,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 42,
+                    "y": 98.6
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 1,
+            "reversedPeriodTimeSeconds": 797,
+            "periodTimeSeconds": 103
+        },
+        {
+            "player": {
+                "name": "Rio Ngumoha",
+                "firstName": "Rio Ngumoha",
+                "slug": "rio-ngumoha",
+                "shortName": "R. Ngumoha",
+                "position": "F",
+                "jerseyNumber": "73",
+                "userCount": 44168,
+                "gender": "M",
+                "sofascoreId": "wmr-3xp",
+                "id": 1881902,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ريو نجوموها",
+                        "bn": "রিও এনগুমোহা",
+                        "hi": "रियो न्गुमोहा",
+                        "ru": "Рио Нгумоа"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ر. نجوموها",
+                        "bn": "আর. এনগুমোহা",
+                        "hi": "आर. न्गुमोहा",
+                        "ru": "Р. Нгумоа"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 14.1,
+                "y": 62.8,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-centre",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 48.8,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 11.5,
+                "y": 60.6,
+                "z": 0
+            },
+            "xg": 0.053280189633369,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9363325,
+            "time": 90,
+            "addedTime": 1,
+            "timeSeconds": 5405,
+            "draw": {
+                "start": {
+                    "x": 62.8,
+                    "y": 14.1
+                },
+                "block": {
+                    "x": 60.6,
+                    "y": 11.5
+                },
+                "end": {
+                    "x": 51.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 51.2,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 1,
+            "reversedPeriodTimeSeconds": 895,
+            "periodTimeSeconds": 5
+        },
+        {
+            "player": {
+                "name": "Víctor Muñoz",
+                "slug": "victor-munoz",
+                "shortName": "V. Muñoz",
+                "position": "M",
+                "jerseyNumber": "23",
+                "userCount": 41021,
+                "gender": "M",
+                "sofascoreId": "cem-tkr",
+                "id": 1145642,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "فيكتور مونوز",
+                        "ru": "Виктор Муньос"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ف. مونوز",
+                        "ru": "В. Муньос"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 10.2,
+                "y": 70.1,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 53.1,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 8.9,
+                "y": 67.1,
+                "z": 0
+            },
+            "xg": 0.020194323733449,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9363324,
+            "time": 90,
+            "addedTime": 1,
+            "timeSeconds": 5402,
+            "draw": {
+                "start": {
+                    "x": 70.1,
+                    "y": 10.2
+                },
+                "block": {
+                    "x": 67.1,
+                    "y": 8.9
+                },
+                "end": {
+                    "x": 46.9,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 46.9,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 1,
+            "reversedPeriodTimeSeconds": 898,
+            "periodTimeSeconds": 2
+        },
+        {
+            "player": {
+                "name": "Rio Ngumoha",
+                "firstName": "Rio Ngumoha",
+                "slug": "rio-ngumoha",
+                "shortName": "R. Ngumoha",
+                "position": "F",
+                "jerseyNumber": "73",
+                "userCount": 44168,
+                "gender": "M",
+                "sofascoreId": "wmr-3xp",
+                "id": 1881902,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ريو نجوموها",
+                        "bn": "রিও এনগুমোহা",
+                        "hi": "रियो न्गुमोहा",
+                        "ru": "Рио Нгумоа"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ر. نجوموها",
+                        "bn": "আর. এনগুমোহা",
+                        "hi": "आर. न्गुमोहा",
+                        "ru": "Р. Нгумоа"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 13.5,
+                "y": 73,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 51.8,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 11.9,
+                "y": 70,
+                "z": 0
+            },
+            "xg": 0.02746863476932,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9363285,
+            "time": 87,
+            "timeSeconds": 5176,
+            "draw": {
+                "start": {
+                    "x": 73,
+                    "y": 13.5
+                },
+                "block": {
+                    "x": 70,
+                    "y": 11.9
+                },
+                "end": {
+                    "x": 48.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 48.2,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 4,
+            "reversedPeriodTimeSeconds": 224,
+            "periodTimeSeconds": 2476
+        },
+        {
+            "player": {
+                "name": "Ronald Araújo",
+                "firstName": "Ronald",
+                "lastName": "Araujo",
+                "slug": "ronald-araujo",
+                "shortName": "R. Araújo",
+                "position": "D",
+                "jerseyNumber": "33",
+                "userCount": 111592,
+                "gender": "M",
+                "sofascoreId": "8jk-j4c",
+                "id": 925097,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "رونالد أراوخو",
+                        "bn": "রোনাল্ড আরাউহো",
+                        "hi": "रोनाल्ड अराउजो",
+                        "ru": "Роналд Араухо"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ر. أراوخو",
+                        "bn": "আর. আরাউহো",
+                        "hi": "आर. अराउजो",
+                        "ru": "Р. Араухо"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 4.8,
+                "y": 43.8,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 51.9,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 3.3,
+                "y": 45.1,
+                "z": 0
+            },
+            "xg": 0.17625431716442,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9363255,
+            "time": 77,
+            "timeSeconds": 4593,
+            "draw": {
+                "start": {
+                    "x": 43.8,
+                    "y": 4.8
+                },
+                "block": {
+                    "x": 45.1,
+                    "y": 3.3
+                },
+                "end": {
+                    "x": 48.1,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 48.1,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 14,
+            "reversedPeriodTimeSeconds": 807,
+            "periodTimeSeconds": 1893
+        },
+        {
+            "player": {
+                "name": "Virgil van Dijk",
+                "firstName": "Virgil",
+                "lastName": "van Dijk",
+                "slug": "virgil-van-dijk",
+                "shortName": "V. van Dijk",
+                "position": "D",
+                "jerseyNumber": "4",
+                "userCount": 80920,
+                "gender": "M",
+                "sofascoreId": "b24-3rq",
+                "id": 151545,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "فيرجيل فان دايك",
+                        "bn": "ভার্জিল ভ্যান ডাইক",
+                        "hi": "वर्जिल वान डिक",
+                        "ru": "Вирджил ван Дейк"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ف. فان دايك",
+                        "bn": "ভি. ভ্যান ডাইক",
+                        "hi": "वी. वान डिक",
+                        "ru": "В. ван Дейк"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 30.2,
+                "y": 46,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-centre",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 50.3,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 22.5,
+                "y": 46.9,
+                "z": 0
+            },
+            "xg": 0.018365511670709,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9363103,
+            "time": 75,
+            "timeSeconds": 4482,
+            "draw": {
+                "start": {
+                    "x": 46,
+                    "y": 30.2
+                },
+                "block": {
+                    "x": 46.9,
+                    "y": 22.5
+                },
+                "end": {
+                    "x": 49.7,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 49.7,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 16,
+            "reversedPeriodTimeSeconds": 918,
+            "periodTimeSeconds": 1782
+        },
+        {
+            "player": {
+                "name": "Myles Lewis-Skelly",
+                "firstName": "Myles Lewis-Skelly",
+                "slug": "lewis-skelly-myles",
+                "shortName": "M. Lewis-Skelly",
+                "position": "D",
+                "jerseyNumber": "49",
+                "userCount": 21001,
+                "gender": "M",
+                "sofascoreId": "hi5-4tk",
+                "id": 1423711,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "مايلز لويس سكيلي",
+                        "bn": "মাইলস লুইস-স্কেলি",
+                        "hi": "माइल्स लुईस-स्केली",
+                        "ru": "Майлс Льюис-Скелли"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "م. لويس سكيلي",
+                        "bn": "এম. লুইস-স্কেলি",
+                        "hi": "एम. लुईस-स्केली",
+                        "ru": "М. Льюис-Скелли"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "miss",
+            "situation": "corner",
+            "playerCoordinates": {
+                "x": 4,
+                "y": 61.5,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 61.7,
+                "z": 29.2
+            },
+            "xg": 0.042960323393345,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Alisson",
+                "firstName": "Alisson Ramses",
+                "lastName": "Alisson",
+                "slug": "alisson",
+                "shortName": "Alisson",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 65351,
+                "gender": "M",
+                "sofascoreId": "bh2-kiq",
+                "id": 243609,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    }
+                }
+            },
+            "id": 9363141,
+            "time": 74,
+            "timeSeconds": 4416,
+            "draw": {
+                "start": {
+                    "x": 61.5,
+                    "y": 4
+                },
+                "end": {
+                    "x": 38.3,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 38.3,
+                    "y": 70.8
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 17,
+            "reversedPeriodTimeSeconds": 984,
+            "periodTimeSeconds": 1716
+        },
+        {
+            "player": {
+                "name": "Christos Tzolis",
+                "firstName": "Christos",
+                "lastName": "Tzolis",
+                "slug": "christos-tzolis",
+                "shortName": "C. Tzolis",
+                "position": "M",
+                "jerseyNumber": "17",
+                "userCount": 50630,
+                "gender": "M",
+                "sofascoreId": "iwj-pj5",
+                "id": 1031259,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "كريستوس تزوليس",
+                        "bn": "ক্রিস্টোস জোলিস",
+                        "hi": "क्रिस्टोस त्ज़ोलिस",
+                        "ru": "Христос Цолис"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ك. تزوليس",
+                        "bn": "সি. জোলিস",
+                        "hi": "सी. त्ज़ोलिस",
+                        "ru": "Х. Цолис"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "save",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 14.8,
+                "y": 33.3,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 47,
+                "z": 1.3
+            },
+            "blockCoordinates": {
+                "x": 0.5,
+                "y": 48,
+                "z": 0
+            },
+            "xg": 0.032865907996893,
+            "xgot": 0.35824006795883,
+            "goalkeeper": {
+                "name": "Alisson",
+                "firstName": "Alisson Ramses",
+                "lastName": "Alisson",
+                "slug": "alisson",
+                "shortName": "Alisson",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 65351,
+                "gender": "M",
+                "sofascoreId": "bh2-kiq",
+                "id": 243609,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    }
+                }
+            },
+            "id": 9363086,
+            "time": 73,
+            "timeSeconds": 4370,
+            "draw": {
+                "start": {
+                    "x": 33.3,
+                    "y": 14.8
+                },
+                "block": {
+                    "x": 48,
+                    "y": 0.5
+                },
+                "end": {
+                    "x": 53,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 53,
+                    "y": 98.7
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 18,
+            "reversedPeriodTimeSeconds": 1030,
+            "periodTimeSeconds": 1670
+        },
+        {
+            "player": {
+                "name": "Jurriën Timber",
+                "firstName": "Jurrien",
+                "lastName": "Timber",
+                "slug": "jurrien-timber",
+                "shortName": "J. Timber",
+                "position": "D",
+                "jerseyNumber": "12",
+                "userCount": 30488,
+                "gender": "M",
+                "sofascoreId": "iww-mhm",
+                "id": 958959,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "يوريان تيمبر",
+                        "bn": "জুরিন টিম্বার",
+                        "hi": "जुरीएन टिम्बर",
+                        "ru": "Юрриен Тимбер"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ي. تيمبر",
+                        "bn": "জে. টিম্বার",
+                        "hi": "जे. टिम्बर",
+                        "ru": "Ю. Тимбер"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 25.1,
+                "y": 69.1,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 51.8,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 17.3,
+                "y": 62.6,
+                "z": 0
+            },
+            "xg": 0.024195745587349,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Alisson",
+                "firstName": "Alisson Ramses",
+                "lastName": "Alisson",
+                "slug": "alisson",
+                "shortName": "Alisson",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 65351,
+                "gender": "M",
+                "sofascoreId": "bh2-kiq",
+                "id": 243609,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    }
+                }
+            },
+            "id": 9363076,
+            "time": 71,
+            "timeSeconds": 4254,
+            "draw": {
+                "start": {
+                    "x": 69.1,
+                    "y": 25.1
+                },
+                "block": {
+                    "x": 62.6,
+                    "y": 17.3
+                },
+                "end": {
+                    "x": 48.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 48.2,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 20,
+            "reversedPeriodTimeSeconds": 1146,
+            "periodTimeSeconds": 1554
+        },
+        {
+            "player": {
+                "name": "Florian Wirtz",
+                "slug": "florian-wirtz",
+                "shortName": "F. Wirtz",
+                "position": "M",
+                "jerseyNumber": "7",
+                "userCount": 133138,
+                "gender": "M",
+                "sofascoreId": "tdb-7jy",
+                "id": 1019322,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "فلوريان فيرتز",
+                        "bn": "ফ্লোরিয়ান উইর্টজ",
+                        "hi": "फ्लोरियन विर्ट्ज़",
+                        "ru": "Флориан Вирц"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ف. فيرتز",
+                        "bn": "এফ. উইর্টজ",
+                        "hi": "एफ. विर्ट्ज़",
+                        "ru": "Ф. Вирц"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "fast-break",
+            "playerCoordinates": {
+                "x": 14.5,
+                "y": 54.4,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-centre",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 49.6,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 12.3,
+                "y": 53.8,
+                "z": 0
+            },
+            "xg": 0.17826491594315,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9362842,
+            "time": 66,
+            "timeSeconds": 3955,
+            "draw": {
+                "start": {
+                    "x": 54.4,
+                    "y": 14.5
+                },
+                "block": {
+                    "x": 53.8,
+                    "y": 12.3
+                },
+                "end": {
+                    "x": 50.4,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 50.4,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 25,
+            "reversedPeriodTimeSeconds": 1445,
+            "periodTimeSeconds": 1255
+        },
+        {
+            "player": {
+                "name": "Noni Madueke",
+                "slug": "noni-madueke",
+                "shortName": "N. Madueke",
+                "position": "F",
+                "jerseyNumber": "20",
+                "userCount": 38171,
+                "gender": "M",
+                "sofascoreId": "utt-2k3",
+                "id": 966547,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "نوني مادويكي",
+                        "bn": "ননি মাদুকে",
+                        "hi": "नोनी मदुके",
+                        "ru": "Нони Мадуэке"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ن. مادويكي",
+                        "bn": "এন. মাদুকে",
+                        "hi": "एन. मदुके",
+                        "ru": "Н. Мадуэке"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 24.8,
+                "y": 66,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 52.3,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 18.8,
+                "y": 61.6,
+                "z": 0
+            },
+            "xg": 0.02624748274684,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Alisson",
+                "firstName": "Alisson Ramses",
+                "lastName": "Alisson",
+                "slug": "alisson",
+                "shortName": "Alisson",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 65351,
+                "gender": "M",
+                "sofascoreId": "bh2-kiq",
+                "id": 243609,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    }
+                }
+            },
+            "id": 9362833,
+            "time": 65,
+            "timeSeconds": 3883,
+            "draw": {
+                "start": {
+                    "x": 66,
+                    "y": 24.8
+                },
+                "block": {
+                    "x": 61.6,
+                    "y": 18.8
+                },
+                "end": {
+                    "x": 47.7,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 47.7,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 26,
+            "reversedPeriodTimeSeconds": 1517,
+            "periodTimeSeconds": 1183
+        },
+        {
+            "player": {
+                "name": "Alexander Isak",
+                "firstName": "Alexander",
+                "lastName": "Isak",
+                "slug": "alexander-isak",
+                "shortName": "A. Isak",
+                "position": "F",
+                "jerseyNumber": "9",
+                "userCount": 87718,
+                "gender": "M",
+                "sofascoreId": "zxr-hsd",
+                "id": 823941,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ألكسندر إيزاك",
+                        "bn": "আলেকজান্ডার ইসাক",
+                        "hi": "अलेक्जेंडर इसाक",
+                        "ru": "Александр Исак"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أ. إيزاك",
+                        "bn": "এ. ইসাক",
+                        "hi": "ए. इसाक",
+                        "ru": "А. Исак"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 7,
+                "y": 31.7,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "high-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 61.5,
+                "z": 61.1
+            },
+            "xg": 0.031192446127534,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9362600,
+            "time": 56,
+            "timeSeconds": 3324,
+            "draw": {
+                "start": {
+                    "x": 31.7,
+                    "y": 7
+                },
+                "end": {
+                    "x": 38.5,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 38.5,
+                    "y": 38.9
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 35,
+            "reversedPeriodTimeSeconds": 2076,
+            "periodTimeSeconds": 624
+        },
+        {
+            "player": {
+                "name": "Bruno Guimarães",
+                "slug": "bruno-guimaraes",
+                "shortName": "B. Guimarães",
+                "position": "M",
+                "jerseyNumber": "39",
+                "userCount": 56948,
+                "gender": "M",
+                "sofascoreId": "z5q-jjd",
+                "id": 866469,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "برونو غيماريش",
+                        "bn": "ব্রুনো গুইমারেস",
+                        "hi": "ब्रूनो गीमरेस",
+                        "ru": "Бруно Гимарайнс"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ب. غيمارايش",
+                        "bn": "বি. গুইমারেস",
+                        "hi": "बी. गीमरेस",
+                        "ru": "Б. Гимарайнс"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 15.3,
+                "y": 72,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 65.2,
+                "z": 5.6
+            },
+            "blockCoordinates": {
+                "x": 9.4,
+                "y": 57.6,
+                "z": 0
+            },
+            "xg": 0.046916704624891,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Alisson",
+                "firstName": "Alisson Ramses",
+                "lastName": "Alisson",
+                "slug": "alisson",
+                "shortName": "Alisson",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 65351,
+                "gender": "M",
+                "sofascoreId": "bh2-kiq",
+                "id": 243609,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    }
+                }
+            },
+            "id": 9362593,
+            "time": 55,
+            "timeSeconds": 3286,
+            "draw": {
+                "start": {
+                    "x": 72,
+                    "y": 15.3
+                },
+                "block": {
+                    "x": 57.6,
+                    "y": 9.4
+                },
+                "end": {
+                    "x": 34.8,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 34.8,
+                    "y": 94.4
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 36,
+            "reversedPeriodTimeSeconds": 2114,
+            "periodTimeSeconds": 586
+        },
+        {
+            "player": {
+                "name": "Florian Wirtz",
+                "slug": "florian-wirtz",
+                "shortName": "F. Wirtz",
+                "position": "M",
+                "jerseyNumber": "7",
+                "userCount": 133138,
+                "gender": "M",
+                "sofascoreId": "tdb-7jy",
+                "id": 1019322,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "فلوريان فيرتز",
+                        "bn": "ফ্লোরিয়ান উইর্টজ",
+                        "hi": "फ्लोरियन विर्ट्ज़",
+                        "ru": "Флориан Вирц"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ف. فيرتز",
+                        "bn": "এফ. উইর্টজ",
+                        "hi": "एफ. विर्ट्ज़",
+                        "ru": "Ф. Вирц"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "regular",
+            "playerCoordinates": {
+                "x": 14.5,
+                "y": 48.7,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 52.6,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 12.8,
+                "y": 48.9,
+                "z": 0
+            },
+            "xg": 0.064600422978401,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9362572,
+            "time": 54,
+            "timeSeconds": 3180,
+            "draw": {
+                "start": {
+                    "x": 48.7,
+                    "y": 14.5
+                },
+                "block": {
+                    "x": 48.9,
+                    "y": 12.8
+                },
+                "end": {
+                    "x": 47.4,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 47.4,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 37,
+            "reversedPeriodTimeSeconds": 2220,
+            "periodTimeSeconds": 480
+        },
+        {
+            "player": {
+                "name": "Declan Rice",
+                "firstName": "Declan",
+                "lastName": "Rice",
+                "slug": "declan-rice",
+                "shortName": "D. Rice",
+                "position": "M",
+                "jerseyNumber": "41",
+                "userCount": 74982,
+                "gender": "M",
+                "sofascoreId": "c64-thg",
+                "id": 856714,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديكلان رايس",
+                        "bn": "ডেক্লান রাইস",
+                        "hi": "डेक्लान राइस",
+                        "ru": "Деклан Райс"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايس",
+                        "bn": "ডি. রাইস",
+                        "hi": "डी. राइस",
+                        "ru": "Д. Райс"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 24.3,
+                "y": 53.6,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-centre",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 49.6,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 17.6,
+                "y": 51.6,
+                "z": 0
+            },
+            "xg": 0.046686161309481,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Alisson",
+                "firstName": "Alisson Ramses",
+                "lastName": "Alisson",
+                "slug": "alisson",
+                "shortName": "Alisson",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 65351,
+                "gender": "M",
+                "sofascoreId": "bh2-kiq",
+                "id": 243609,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    }
+                }
+            },
+            "id": 9361907,
+            "time": 45,
+            "addedTime": 1,
+            "timeSeconds": 2743,
+            "draw": {
+                "start": {
+                    "x": 53.6,
+                    "y": 24.3
+                },
+                "block": {
+                    "x": 51.6,
+                    "y": 17.6
+                },
+                "end": {
+                    "x": 50.4,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 50.4,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 1,
+            "reversedPeriodTimeSeconds": 2657,
+            "periodTimeSeconds": 43
+        },
+        {
+            "player": {
+                "name": "Alexis Mac Allister",
+                "slug": "alexis-mac-allister",
+                "shortName": "A. Mac Allister",
+                "position": "M",
+                "jerseyNumber": "10",
+                "userCount": 71272,
+                "gender": "M",
+                "sofascoreId": "hhi-bnc",
+                "id": 895324,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليكسيس ماك أليستر",
+                        "bn": "অ্যালেক্সিস ম্যাক অ্যালিস্টার",
+                        "hi": "एलेक्सिस मैक एलिस्टर",
+                        "ru": "Алексис Мак Аллистер"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أ. ماك أليستر",
+                        "bn": "এ. ম্যাক অ্যালিস্টার",
+                        "hi": "ए. मैक एलिस्टर",
+                        "ru": "А. Аллистер"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 8.8,
+                "y": 49.7,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "close-high",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 50.6,
+                "z": 58.3
+            },
+            "xg": 0.098318032920361,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9361863,
+            "time": 43,
+            "timeSeconds": 2525,
+            "draw": {
+                "start": {
+                    "x": 49.7,
+                    "y": 8.8
+                },
+                "end": {
+                    "x": 49.4,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 49.4,
+                    "y": 41.7
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 3,
+            "reversedPeriodTimeSeconds": 175,
+            "periodTimeSeconds": 2525
+        },
+        {
+            "player": {
+                "name": "Florian Wirtz",
+                "slug": "florian-wirtz",
+                "shortName": "F. Wirtz",
+                "position": "M",
+                "jerseyNumber": "7",
+                "userCount": 133138,
+                "gender": "M",
+                "sofascoreId": "tdb-7jy",
+                "id": 1019322,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "فلوريان فيرتز",
+                        "bn": "ফ্লোরিয়ান উইর্টজ",
+                        "hi": "फ्लोरियन विर्ट्ज़",
+                        "ru": "Флориан Вирц"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ف. فيرتز",
+                        "bn": "এফ. উইর্টজ",
+                        "hi": "एफ. विर्ट्ज़",
+                        "ru": "Ф. Вирц"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "post",
+            "situation": "free-kick",
+            "playerCoordinates": {
+                "x": 13.3,
+                "y": 18.2,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "high",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 46.8,
+                "z": 39.2
+            },
+            "xg": 0.039593737572432,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9361713,
+            "time": 39,
+            "timeSeconds": 2324,
+            "draw": {
+                "start": {
+                    "x": 18.2,
+                    "y": 13.3
+                },
+                "end": {
+                    "x": 53.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 53.2,
+                    "y": 60.8
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 7,
+            "reversedPeriodTimeSeconds": 376,
+            "periodTimeSeconds": 2324
+        },
+        {
+            "player": {
+                "name": "Alexander Isak",
+                "firstName": "Alexander",
+                "lastName": "Isak",
+                "slug": "alexander-isak",
+                "shortName": "A. Isak",
+                "position": "F",
+                "jerseyNumber": "9",
+                "userCount": 87718,
+                "gender": "M",
+                "sofascoreId": "zxr-hsd",
+                "id": 823941,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ألكسندر إيزاك",
+                        "bn": "আলেকজান্ডার ইসাক",
+                        "hi": "अलेक्जेंडर इसाक",
+                        "ru": "Александр Исак"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أ. إيزاك",
+                        "bn": "এ. ইসাক",
+                        "hi": "ए. इसाक",
+                        "ru": "А. Исак"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 13.3,
+                "y": 35.4,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "close-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 58.2,
+                "z": 16.7
+            },
+            "xg": 0.051800057291985,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9361634,
+            "time": 36,
+            "timeSeconds": 2154,
+            "draw": {
+                "start": {
+                    "x": 35.4,
+                    "y": 13.3
+                },
+                "end": {
+                    "x": 41.8,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 41.8,
+                    "y": 83.3
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 10,
+            "reversedPeriodTimeSeconds": 546,
+            "periodTimeSeconds": 2154
+        },
+        {
+            "player": {
+                "name": "Alexis Mac Allister",
+                "slug": "alexis-mac-allister",
+                "shortName": "A. Mac Allister",
+                "position": "M",
+                "jerseyNumber": "10",
+                "userCount": 71272,
+                "gender": "M",
+                "sofascoreId": "hhi-bnc",
+                "id": 895324,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليكسيس ماك أليستر",
+                        "bn": "অ্যালেক্সিস ম্যাক অ্যালিস্টার",
+                        "hi": "एलेक्सिस मैक एलिस्टर",
+                        "ru": "Алексис Мак Аллистер"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أ. ماك أليستر",
+                        "bn": "এ. ম্যাক অ্যালিস্টার",
+                        "hi": "ए. मैक एलिस्टर",
+                        "ru": "А. Аллистер"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "regular",
+            "playerCoordinates": {
+                "x": 21.8,
+                "y": 75,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 40.3,
+                "z": 4.2
+            },
+            "xg": 0.015836240723729,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9361604,
+            "time": 33,
+            "timeSeconds": 1968,
+            "draw": {
+                "start": {
+                    "x": 75,
+                    "y": 21.8
+                },
+                "end": {
+                    "x": 59.7,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 59.7,
+                    "y": 95.8
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 13,
+            "reversedPeriodTimeSeconds": 732,
+            "periodTimeSeconds": 1968
+        },
+        {
+            "player": {
+                "name": "Miloš Kerkez",
+                "firstName": "Milos",
+                "lastName": "Kerkez",
+                "slug": "milos-kerkez",
+                "shortName": "M. Kerkez",
+                "position": "D",
+                "jerseyNumber": "6",
+                "userCount": 25378,
+                "gender": "M",
+                "sofascoreId": "kmu-gwg",
+                "id": 1097425,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ميلوش كيركيز",
+                        "bn": "মিলোস কেরকেজ",
+                        "hi": "मिलोस केर्केज़",
+                        "ru": "Милош Керкез"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "م. كيركيز",
+                        "bn": "এম. কেরকেজ",
+                        "hi": "एम. केर्केज़",
+                        "ru": "М. Керкез"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "fast-break",
+            "playerCoordinates": {
+                "x": 14.1,
+                "y": 49.9,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 61.7,
+                "z": 16.7
+            },
+            "xg": 0.11744922399521,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9361583,
+            "time": 31,
+            "timeSeconds": 1820,
+            "draw": {
+                "start": {
+                    "x": 49.9,
+                    "y": 14.1
+                },
+                "end": {
+                    "x": 38.3,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 38.3,
+                    "y": 83.3
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 15,
+            "reversedPeriodTimeSeconds": 880,
+            "periodTimeSeconds": 1820
+        },
+        {
+            "player": {
+                "name": "Ronald Araújo",
+                "firstName": "Ronald",
+                "lastName": "Araujo",
+                "slug": "ronald-araujo",
+                "shortName": "R. Araújo",
+                "position": "D",
+                "jerseyNumber": "33",
+                "userCount": 111592,
+                "gender": "M",
+                "sofascoreId": "8jk-j4c",
+                "id": 925097,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "رونالد أراوخو",
+                        "bn": "রোনাল্ড আরাউহো",
+                        "hi": "रोनाल्ड अराउजो",
+                        "ru": "Роналд Араухо"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ر. أراوخو",
+                        "bn": "আর. আরাউহো",
+                        "hi": "आर. अराउजो",
+                        "ru": "Р. Араухо"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "corner",
+            "playerCoordinates": {
+                "x": 12.5,
+                "y": 59.3,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 52.4,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 11.7,
+                "y": 58.5,
+                "z": 0
+            },
+            "xg": 0.0094715440645814,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9361875,
+            "time": 28,
+            "timeSeconds": 1677,
+            "draw": {
+                "start": {
+                    "x": 59.3,
+                    "y": 12.5
+                },
+                "block": {
+                    "x": 58.5,
+                    "y": 11.7
+                },
+                "end": {
+                    "x": 47.6,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 47.6,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 18,
+            "reversedPeriodTimeSeconds": 1023,
+            "periodTimeSeconds": 1677
+        },
+        {
+            "player": {
+                "name": "Virgil van Dijk",
+                "firstName": "Virgil",
+                "lastName": "van Dijk",
+                "slug": "virgil-van-dijk",
+                "shortName": "V. van Dijk",
+                "position": "D",
+                "jerseyNumber": "4",
+                "userCount": 80920,
+                "gender": "M",
+                "sofascoreId": "b24-3rq",
+                "id": 151545,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "فيرجيل فان دايك",
+                        "bn": "ভার্জিল ভ্যান ডাইক",
+                        "hi": "वर्जिल वान डिक",
+                        "ru": "Вирджил ван Дейк"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ف. فان دايك",
+                        "bn": "ভি. ভ্যান ডাইক",
+                        "hi": "वी. वान डिक",
+                        "ru": "В. ван Дейк"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "corner",
+            "playerCoordinates": {
+                "x": 10.5,
+                "y": 52.8,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "close-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 57,
+                "z": 5.6
+            },
+            "blockCoordinates": {
+                "x": 2.8,
+                "y": 46,
+                "z": 0
+            },
+            "xg": 0.028908444568515,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9361427,
+            "time": 27,
+            "timeSeconds": 1617,
+            "draw": {
+                "start": {
+                    "x": 52.8,
+                    "y": 10.5
+                },
+                "block": {
+                    "x": 46,
+                    "y": 2.8
+                },
+                "end": {
+                    "x": 43,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 43,
+                    "y": 94.4
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 19,
+            "reversedPeriodTimeSeconds": 1083,
+            "periodTimeSeconds": 1617
+        },
+        {
+            "player": {
+                "name": "Cody Gakpo",
+                "firstName": "Cody",
+                "lastName": "Gakpo",
+                "slug": "cody-gakpo",
+                "shortName": "C. Gakpo",
+                "position": "M",
+                "jerseyNumber": "18",
+                "userCount": 52518,
+                "gender": "M",
+                "sofascoreId": "xun-xwt",
+                "id": 862967,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "كودي جاكبو",
+                        "bn": "কোডি গাকপো",
+                        "hi": "कोडी गाकपो",
+                        "ru": "Коди Гакпо"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ك. جاكبو",
+                        "bn": "সি. গাকপো",
+                        "hi": "सी. गाकपो",
+                        "ru": "К. Гакпо"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "set-piece",
+            "playerCoordinates": {
+                "x": 11.3,
+                "y": 61.1,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 52.6,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 10.3,
+                "y": 59.9,
+                "z": 0
+            },
+            "xg": 0.042235858738422,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "David Raya",
+                "firstName": "David",
+                "lastName": "Raya",
+                "slug": "david-raya",
+                "shortName": "D. Raya",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 39846,
+                "gender": "M",
+                "sofascoreId": "p3r-fq7",
+                "id": 581310,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديفيد رايا",
+                        "bn": "ডেভিড রায়া",
+                        "hi": "डेविड राया",
+                        "ru": "Давид Рая"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايا",
+                        "bn": "ডি. রায়া",
+                        "hi": "डी. राया",
+                        "ru": "Д. Рая"
+                    }
+                }
+            },
+            "id": 9361410,
+            "time": 27,
+            "timeSeconds": 1568,
+            "draw": {
+                "start": {
+                    "x": 61.1,
+                    "y": 11.3
+                },
+                "block": {
+                    "x": 59.9,
+                    "y": 10.3
+                },
+                "end": {
+                    "x": 47.4,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 47.4,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 19,
+            "reversedPeriodTimeSeconds": 1132,
+            "periodTimeSeconds": 1568
+        },
+        {
+            "player": {
+                "name": "Declan Rice",
+                "firstName": "Declan",
+                "lastName": "Rice",
+                "slug": "declan-rice",
+                "shortName": "D. Rice",
+                "position": "M",
+                "jerseyNumber": "41",
+                "userCount": 74982,
+                "gender": "M",
+                "sofascoreId": "c64-thg",
+                "id": 856714,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديكلان رايس",
+                        "bn": "ডেক্লান রাইস",
+                        "hi": "डेक्लान राइस",
+                        "ru": "Деклан Райс"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايس",
+                        "bn": "ডি. রাইস",
+                        "hi": "डी. राइस",
+                        "ru": "Д. Райс"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "save",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 15.8,
+                "y": 64.6,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 48.1,
+                "z": 1.9
+            },
+            "blockCoordinates": {
+                "x": 1.4,
+                "y": 51.1,
+                "z": 0
+            },
+            "xg": 0.055167175829411,
+            "xgot": 0.095440052449703,
+            "goalkeeper": {
+                "name": "Alisson",
+                "firstName": "Alisson Ramses",
+                "lastName": "Alisson",
+                "slug": "alisson",
+                "shortName": "Alisson",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 65351,
+                "gender": "M",
+                "sofascoreId": "bh2-kiq",
+                "id": 243609,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    }
+                }
+            },
+            "id": 9361392,
+            "time": 25,
+            "timeSeconds": 1488,
+            "draw": {
+                "start": {
+                    "x": 64.6,
+                    "y": 15.8
+                },
+                "block": {
+                    "x": 51.1,
+                    "y": 1.4
+                },
+                "end": {
+                    "x": 51.9,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 51.9,
+                    "y": 98.1
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 21,
+            "reversedPeriodTimeSeconds": 1212,
+            "periodTimeSeconds": 1488
+        },
+        {
+            "player": {
+                "name": "Bruno Guimarães",
+                "slug": "bruno-guimaraes",
+                "shortName": "B. Guimarães",
+                "position": "M",
+                "jerseyNumber": "39",
+                "userCount": 56948,
+                "gender": "M",
+                "sofascoreId": "z5q-jjd",
+                "id": 866469,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "برونو غيماريش",
+                        "bn": "ব্রুনো গুইমারেস",
+                        "hi": "ब्रूनो गीमरेस",
+                        "ru": "Бруно Гимарайнс"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ب. غيمارايش",
+                        "bn": "বি. গুইমারেস",
+                        "hi": "बी. गीमरेस",
+                        "ru": "Б. Гимарайнс"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 14.4,
+                "y": 69.9,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 60.8,
+                "z": 2.8
+            },
+            "xg": 0.047918986529112,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Alisson",
+                "firstName": "Alisson Ramses",
+                "lastName": "Alisson",
+                "slug": "alisson",
+                "shortName": "Alisson",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 65351,
+                "gender": "M",
+                "sofascoreId": "bh2-kiq",
+                "id": 243609,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    }
+                }
+            },
+            "id": 9361386,
+            "time": 24,
+            "timeSeconds": 1408,
+            "draw": {
+                "start": {
+                    "x": 69.9,
+                    "y": 14.4
+                },
+                "end": {
+                    "x": 39.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 39.2,
+                    "y": 97.2
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 22,
+            "reversedPeriodTimeSeconds": 1292,
+            "periodTimeSeconds": 1408
+        },
+        {
+            "player": {
+                "name": "Kai Havertz",
+                "firstName": "Kai",
+                "lastName": "Havertz",
+                "slug": "kai-havertz",
+                "shortName": "K. Havertz",
+                "position": "F",
+                "jerseyNumber": "29",
+                "userCount": 69416,
+                "gender": "M",
+                "sofascoreId": "ghw-pzi",
+                "id": 836705,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "كاي هافيرتس",
+                        "bn": "কাই হাভার্টজ",
+                        "hi": "काई हावर्ट्ज़",
+                        "ru": "Кай Хаверц"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "ك. هافيرتس",
+                        "bn": "কে. হাভার্টজ",
+                        "hi": "के. हावर्ट्ज़",
+                        "ru": "К. Хаверц"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "goal",
+            "goalType": "regular",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 3.7,
+                "y": 44.5,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 52.8,
+                "z": 5.1
+            },
+            "xg": 0.64013540744781,
+            "xgot": 0.9895099401474,
+            "goalkeeper": {
+                "name": "Alisson",
+                "firstName": "Alisson Ramses",
+                "lastName": "Alisson",
+                "slug": "alisson",
+                "shortName": "Alisson",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 65351,
+                "gender": "M",
+                "sofascoreId": "bh2-kiq",
+                "id": 243609,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    }
+                }
+            },
+            "id": 9361187,
+            "time": 16,
+            "timeSeconds": 930,
+            "draw": {
+                "start": {
+                    "x": 44.5,
+                    "y": 3.7
+                },
+                "end": {
+                    "x": 47.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 47.2,
+                    "y": 94.9
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 30,
+            "reversedPeriodTimeSeconds": 1770,
+            "periodTimeSeconds": 930
+        },
+        {
+            "player": {
+                "name": "Declan Rice",
+                "firstName": "Declan",
+                "lastName": "Rice",
+                "slug": "declan-rice",
+                "shortName": "D. Rice",
+                "position": "M",
+                "jerseyNumber": "41",
+                "userCount": 74982,
+                "gender": "M",
+                "sofascoreId": "c64-thg",
+                "id": 856714,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "ديكلان رايس",
+                        "bn": "ডেক্লান রাইস",
+                        "hi": "डेक्लान राइस",
+                        "ru": "Деклан Райс"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "د. رايس",
+                        "bn": "ডি. রাইস",
+                        "hi": "डी. राइस",
+                        "ru": "Д. Райс"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 25.6,
+                "y": 31.1,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "high-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 36,
+                "z": 95.8
+            },
+            "xg": 0.021672690287232,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Alisson",
+                "firstName": "Alisson Ramses",
+                "lastName": "Alisson",
+                "slug": "alisson",
+                "shortName": "Alisson",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 65351,
+                "gender": "M",
+                "sofascoreId": "bh2-kiq",
+                "id": 243609,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "أليسون",
+                        "bn": "অ্যালিসন",
+                        "hi": "एलिसन",
+                        "ru": "Алиссон"
+                    }
+                }
+            },
+            "id": 9361173,
+            "time": 15,
+            "timeSeconds": 887,
+            "draw": {
+                "start": {
+                    "x": 31.1,
+                    "y": 25.6
+                },
+                "end": {
+                    "x": 64,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 64,
+                    "y": 4.2
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 31,
+            "reversedPeriodTimeSeconds": 1813,
+            "periodTimeSeconds": 887
+        }
+    ]
+}
