@@ -10,9 +10,10 @@ def fetch_shots(event_id: int):
     url=f'https://www.sofascore.com/api/v1/event/{event_id}/shotmap'
     response = tls_requests.get(url, 
                                 headers={'User-Agent': 'Mozilla/5.0',
-                                            'Referer':'https://www.sofascore.com/',
-                                            'Origin':'https://www.sofascore.com',
-                                            'X-Requested-With': 'XMLHttpRequest'}, http2='http1')
+                                        'Referer':'https://www.sofascore.com/',
+                                        'Origin':'https://www.sofascore.com',
+                                        'X-Requested-With': 'XMLHttpRequest'}, 
+                                http2='http1')
     data = response.json()
 
     #If you want to store the json then remove bellow comments.
