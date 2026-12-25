@@ -8,4 +8,5 @@ exp.ipynb
 
 test.*
 
-shotmapppp.csv
+*.csv
+!shotsdata.csv

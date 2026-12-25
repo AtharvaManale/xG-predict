@@ -52,7 +52,8 @@ def fetch_matches(season_id: int, all_matches: list):
 if __name__ == '__main__':
     seasons = fetch_seasons()
     season_ids = []
-    for i in range(1, 6): # Last 5 seasons
+    n = 5 # Last 5 seasons
+    for i in range(1, n+1):
         season_ids.append(seasons[i]["id"])
 
     all_matches = []
@@ -60,10 +61,8 @@ if __name__ == '__main__':
     for id in season_ids:
         all_matches = fetch_matches(id, all_matches)
 
-    #If you want to store the json then remove bellow comments.
-    #try:
-    #    with open(f"sofascore_last_5season_matches", "w", encoding="utf-8") as f:
-    #            json.dump(all_matches, f, indent=4, ensure_ascii=False)
-    #except FileExistsError as e:
-    #    print(str(e))
-    
+    try:
+        with open(f"sofascore_last_5season_matches", "w", encoding="utf-8") as f:
+                json.dump(all_matches, f, indent=4, ensure_ascii=False)
+    except FileExistsError as e:
+        print(str(e))
