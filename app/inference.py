@@ -12,4 +12,4 @@ class Model:
 
     def predict(self, input: InputSchemaV1):
 
-        return self.model.predict(input)[0]
+        return self.model.predict_proba(input)[0]
